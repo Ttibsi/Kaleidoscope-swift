@@ -82,6 +82,66 @@ struct Lexer {
     }
 }
 
+struct Parser {
+    class AST {}
+
+    class NumberAST: AST {
+        let val: Double
+        init(V: Double) { self.val = V }
+    }
+
+    class VariableAST: AST {
+        let name: String
+        init(str: String) { self.name = str }
+    }
+
+    class BinOpAST: AST {
+        let op: Character 
+        let left: AST
+        let right: AST
+
+        init(op: Character, left: AST, right: AST) {
+            self.op    = op
+            self.left  = left
+            self.right = right
+        }
+    }
+
+    class CallAST: AST {
+        let callee: String
+        let args: [AST]
+
+        init(str: String, args: [AST]) {
+            self.callee = str
+            self.args = args
+        }
+    }
+
+    class PrototypeAST: AST {
+        let name: String
+        let args: [AST]
+
+        init(str: String, args: [AST]) {
+            self.name = str
+            self.args = args
+        }
+
+        func getName() -> String {
+            return self.name
+        }
+    }
+
+    class FunctionAST: AST {
+        let proto: PrototypeAST 
+        let body: [AST]
+
+        init(proto: PrototypeAST, body: [AST]) {
+            self.proto = proto 
+            self.body = body
+        }
+    }
+}
+
 @main
 struct Kaleidoscope {
     static func main() {
