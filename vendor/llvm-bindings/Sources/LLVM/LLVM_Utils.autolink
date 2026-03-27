@@ -1,0 +1,8 @@
+-lstdc++
+-lswiftCxx
+-lswiftCxxStdlib
+-lswiftSwiftOnoneSupport
+-lswiftCore
+-lswift_Concurrency
+-lswift_StringProcessing
+-lswift_RegexParser

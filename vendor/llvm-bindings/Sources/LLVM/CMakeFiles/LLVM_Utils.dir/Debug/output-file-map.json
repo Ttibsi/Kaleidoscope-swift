@@ -1,0 +1,13 @@
+{
+	"" : 
+	{
+		"swift-dependencies" : "Sources/LLVM/CMakeFiles/LLVM_Utils.dir/Debug/LLVM_Utils.swiftdeps"
+	},
+	"/home/auri/workspace/swift-llvm-bindings/Sources/LLVM/LLVM_Utils.swift" : 
+	{
+		"dependencies" : "Sources/LLVM/CMakeFiles/LLVM_Utils.dir/LLVM_Utils.swift.o.d",
+		"diagnostics" : "Sources/LLVM/CMakeFiles/LLVM_Utils.dir/LLVM_Utils.swift.o.dia",
+		"object" : "Sources/LLVM/CMakeFiles/LLVM_Utils.dir/LLVM_Utils.swift.o",
+		"swift-dependencies" : "Sources/LLVM/CMakeFiles/LLVM_Utils.dir/LLVM_Utils.swift.o.swiftdeps"
+	}
+}
