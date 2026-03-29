@@ -1,4 +1,5 @@
 import Foundation
+import LLVM_C
 
 func getchar() throws -> Character? {
     let data = try FileHandle.standardInput.read(upToCount: 1)
@@ -112,11 +113,16 @@ struct Parser {
         "*": 40
     ]
 
-    class AST {}
+    var ctx: LLVMContext
+
+    class AST {
+        func codegen() -> Value {}
+    }
 
     class NumberAST: AST {
         let val: Double
         init(val: Double) { self.val = val }
+        override func codegen() -> Value {}
     }
 
     class VariableAST: AST {
@@ -185,6 +191,10 @@ struct Parser {
     }
 
     func logErrorP(msg: String) -> AST? {
+        return logError(msg: msg)
+    }
+
+    func logErrorV(msg: String) -> AST?{
         return logError(msg: msg)
     }
 
@@ -364,9 +374,6 @@ struct Parser {
     }
 }
 
-@main
-struct Kaleidoscope {
-    static func main() {
-        print("Hello, Swift!")
-    }
+func main() {
+    print("Hello, Swift!")
 }

@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../libLLVMDebuginfod.a CMakeFiles/LLVMDebuginfod.dir/BuildIDFetcher.cpp.o CMakeFiles/LLVMDebuginfod.dir/Debuginfod.cpp.o
+/usr/bin/ranlib -D ../libLLVMDebuginfod.a

@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../libLLVMABI.a CMakeFiles/LLVMABI.dir/Types.cpp.o
+/usr/bin/ranlib -D ../libLLVMABI.a

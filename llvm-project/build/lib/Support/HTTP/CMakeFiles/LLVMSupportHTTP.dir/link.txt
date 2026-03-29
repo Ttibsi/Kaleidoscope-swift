@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../../libLLVMSupportHTTP.a CMakeFiles/LLVMSupportHTTP.dir/HTTPClient.cpp.o CMakeFiles/LLVMSupportHTTP.dir/HTTPServer.cpp.o
+/usr/bin/ranlib -D ../../libLLVMSupportHTTP.a

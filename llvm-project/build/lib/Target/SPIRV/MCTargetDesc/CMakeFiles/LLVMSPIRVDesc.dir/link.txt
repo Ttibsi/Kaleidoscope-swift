@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../../../libLLVMSPIRVDesc.a CMakeFiles/LLVMSPIRVDesc.dir/SPIRVBaseInfo.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVMCAsmInfo.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVMCTargetDesc.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVTargetStreamer.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVAsmBackend.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVMCCodeEmitter.cpp.o CMakeFiles/LLVMSPIRVDesc.dir/SPIRVInstPrinter.cpp.o
+/usr/bin/ranlib -D ../../../libLLVMSPIRVDesc.a

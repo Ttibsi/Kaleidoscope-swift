@@ -1,13 +1,4 @@
-LLVM_HEADERS_PATH = $(PWD)/vendor/llvm-headers
-LLVM_GENERATED_HEADERS_PATH = $(PWD)/vendor/llvm-generated-headers
 
-.PHONY: build clean
+all:
+	swiftc src/main.swift -module-link-name LLVM_C `./llvm-project/build/bin/llvm-config --libs interpreter` -L ./llvm-project/build/lib -lstdc++ -lcurses -lm -I ./llvm-project/llvm/include -I ./llvm-project/build/include -Xcc -D__STDC_CONSTANT_MACROS -Xcc -D__STDC_LIMIT_MACROS -Xcc -D__STDC_FORMAT_MACROS
 
-build:
-	SWIFT_LLVM_BINDINGS_PATH_TO_LLVM_HEADERS=$(LLVM_HEADERS_PATH) \
-	SWIFT_LLVM_BINDINGS_PATH_TO_LLVM_GENERATED_HEADERS=$(LLVM_GENERATED_HEADERS_PATH) \
-	swift build
-
-clean:
-	swift package clean
-	rm -rf .build

@@ -1,0 +1,23 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/HexagonCommonTableGen"
+  "HexagonGenAsmMatcher.inc"
+  "HexagonGenAsmWriter.inc"
+  "HexagonGenCallingConv.inc"
+  "HexagonGenDAGISel.inc"
+  "HexagonGenDFAPacketizer.inc"
+  "HexagonGenDisassemblerTables.inc"
+  "HexagonGenInstrInfo.inc"
+  "HexagonGenMCCodeEmitter.inc"
+  "HexagonGenRegisterInfo.inc"
+  "HexagonGenRegisterInfoEnums.inc"
+  "HexagonGenRegisterInfoHeader.inc"
+  "HexagonGenRegisterInfoMCDesc.inc"
+  "HexagonGenRegisterInfoTargetDesc.inc"
+  "HexagonGenSDNodeInfo.inc"
+  "HexagonGenSubtargetInfo.inc"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/HexagonCommonTableGen.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

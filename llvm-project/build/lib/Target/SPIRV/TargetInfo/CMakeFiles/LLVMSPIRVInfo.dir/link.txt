@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../../../libLLVMSPIRVInfo.a CMakeFiles/LLVMSPIRVInfo.dir/SPIRVTargetInfo.cpp.o
+/usr/bin/ranlib -D ../../../libLLVMSPIRVInfo.a

@@ -1,0 +1,2 @@
+/usr/bin/ar Dqc ../libLLVMDTLTO.a CMakeFiles/LLVMDTLTO.dir/DTLTO.cpp.o
+/usr/bin/ranlib -D ../libLLVMDTLTO.a

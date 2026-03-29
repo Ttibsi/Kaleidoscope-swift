@@ -1,0 +1,521 @@
+/*===- TableGen'erated file -------------------------------------*- C++ -*-===*\
+|*                                                                            *|
+|* Target SDNode descriptions                                                 *|
+|*                                                                            *|
+|* Automatically generated file, do not edit!                                 *|
+|* From: AMDGPU.td                                                            *|
+|*                                                                            *|
+\*===----------------------------------------------------------------------===*/
+
+#ifdef GET_SDNODE_ENUM
+#undef GET_SDNODE_ENUM
+
+namespace llvm::AMDGPUISD {
+
+enum GenNodeType : unsigned {
+  ATOMIC_CMP_SWAP = ISD::BUILTIN_OP_END,
+  BFE_I32,
+  BFE_U32,
+  BFI,
+  BFM,
+  BORROW,
+  BRANCH_COND,
+  BUFFER_ATOMIC_ADD,
+  BUFFER_ATOMIC_AND,
+  BUFFER_ATOMIC_CMPSWAP,
+  BUFFER_ATOMIC_COND_SUB_U32,
+  BUFFER_ATOMIC_CSUB,
+  BUFFER_ATOMIC_DEC,
+  BUFFER_ATOMIC_FADD,
+  BUFFER_ATOMIC_FMAX,
+  BUFFER_ATOMIC_FMIN,
+  BUFFER_ATOMIC_INC,
+  BUFFER_ATOMIC_OR,
+  BUFFER_ATOMIC_SMAX,
+  BUFFER_ATOMIC_SMIN,
+  BUFFER_ATOMIC_SUB,
+  BUFFER_ATOMIC_SWAP,
+  BUFFER_ATOMIC_UMAX,
+  BUFFER_ATOMIC_UMIN,
+  BUFFER_ATOMIC_XOR,
+  BUFFER_LOAD,
+  BUFFER_LOAD_BYTE,
+  BUFFER_LOAD_BYTE_TFE,
+  BUFFER_LOAD_FORMAT,
+  BUFFER_LOAD_FORMAT_D16,
+  BUFFER_LOAD_FORMAT_TFE,
+  BUFFER_LOAD_SHORT,
+  BUFFER_LOAD_SHORT_TFE,
+  BUFFER_LOAD_TFE,
+  BUFFER_LOAD_UBYTE,
+  BUFFER_LOAD_UBYTE_TFE,
+  BUFFER_LOAD_USHORT,
+  BUFFER_LOAD_USHORT_TFE,
+  BUFFER_STORE,
+  BUFFER_STORE_BYTE,
+  BUFFER_STORE_FORMAT,
+  BUFFER_STORE_FORMAT_D16,
+  BUFFER_STORE_SHORT,
+  CALL,
+  CARRY,
+  CLAMP,
+  CONST_DATA_PTR,
+  COS_HW,
+  CVT_F32_UBYTE0,
+  CVT_F32_UBYTE1,
+  CVT_F32_UBYTE2,
+  CVT_F32_UBYTE3,
+  CVT_PKNORM_I16_F32,
+  CVT_PKNORM_U16_F32,
+  CVT_PKRTZ_F16_F32,
+  CVT_PK_I16_I32,
+  CVT_PK_U16_U32,
+  DENORM_MODE,
+  DIV_FIXUP,
+  DIV_FMAS,
+  DIV_SCALE,
+  DS_ORDERED_COUNT,
+  DWORDADDR,
+  ELSE,
+  ENDPGM,
+  ENDPGM_TRAP,
+  EXP,
+  FDOT2,
+  FFBH_U32,
+  FFBL_B32,
+  FLAT_LOAD_MONITOR,
+  FMAD_FTZ,
+  FMAX3,
+  FMAXIMUM3,
+  FMAX_LEGACY,
+  FMA_W_CHAIN,
+  FMED3,
+  FMIN3,
+  FMINIMUM3,
+  FMIN_LEGACY,
+  FMUL_LEGACY,
+  FMUL_W_CHAIN,
+  FP_CLASS,
+  FP_TO_FP16,
+  FRACT,
+  GLOBAL_LOAD_MONITOR,
+  IF,
+  LDS,
+  LOAD_D16_HI,
+  LOAD_D16_HI_I8,
+  LOAD_D16_HI_U8,
+  LOAD_D16_LO,
+  LOAD_D16_LO_I8,
+  LOAD_D16_LO_U8,
+  LOG,
+  LOOP,
+  MAD_I24,
+  MAD_U24,
+  MULHI_I24,
+  MULHI_U24,
+  MUL_I24,
+  MUL_U24,
+  PC_ADD_REL_OFFSET,
+  PC_ADD_REL_OFFSET64,
+  PERM,
+  RCP,
+  RCP_IFLAG,
+  RCP_LEGACY,
+  REGISTER_LOAD,
+  REGISTER_STORE,
+  RETURN_TO_EPILOG,
+  RET_GLUE,
+  RSQ,
+  RSQ_CLAMP,
+  SBUFFER_LOAD,
+  SBUFFER_LOAD_BYTE,
+  SBUFFER_LOAD_SHORT,
+  SBUFFER_LOAD_UBYTE,
+  SBUFFER_LOAD_USHORT,
+  SBUFFER_PREFETCH_DATA,
+  SETCC,
+  SIMULATED_TRAP,
+  SIN_HW,
+  SMAX3,
+  SMED3,
+  SMIN3,
+  STORE_MSKOR,
+  TBUFFER_LOAD_FORMAT,
+  TBUFFER_LOAD_FORMAT_D16,
+  TBUFFER_STORE_FORMAT,
+  TBUFFER_STORE_FORMAT_D16,
+  TC_RETURN,
+  TC_RETURN_CHAIN,
+  TC_RETURN_CHAIN_DVGPR,
+  TC_RETURN_GFX,
+  TC_RETURN_GFX_WholeWave,
+  TRAP,
+  UMAX3,
+  UMED3,
+  UMIN3,
+  URECIP,
+  WHOLE_WAVE_RETURN,
+  WHOLE_WAVE_SETUP,
+};
+
+static constexpr unsigned GENERATED_OPCODE_END = WHOLE_WAVE_SETUP + 1;
+
+} // namespace llvm::AMDGPUISD
+
+#endif // GET_SDNODE_ENUM
+
+#ifdef GET_SDNODE_DESC
+#undef GET_SDNODE_DESC
+
+namespace llvm {
+
+
+#ifdef __GNUC__
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Woverlength-strings"
+#endif
+static constexpr char AMDGPUSDNodeNamesStorage[] =
+  "\0"
+  "AMDGPUISD::ATOMIC_CMP_SWAP\0"
+  "AMDGPUISD::BFE_I32\0"
+  "AMDGPUISD::BFE_U32\0"
+  "AMDGPUISD::BFI\0"
+  "AMDGPUISD::BFM\0"
+  "AMDGPUISD::BORROW\0"
+  "AMDGPUISD::BRANCH_COND\0"
+  "AMDGPUISD::BUFFER_ATOMIC_ADD\0"
+  "AMDGPUISD::BUFFER_ATOMIC_AND\0"
+  "AMDGPUISD::BUFFER_ATOMIC_CMPSWAP\0"
+  "AMDGPUISD::BUFFER_ATOMIC_COND_SUB_U32\0"
+  "AMDGPUISD::BUFFER_ATOMIC_CSUB\0"
+  "AMDGPUISD::BUFFER_ATOMIC_DEC\0"
+  "AMDGPUISD::BUFFER_ATOMIC_FADD\0"
+  "AMDGPUISD::BUFFER_ATOMIC_FMAX\0"
+  "AMDGPUISD::BUFFER_ATOMIC_FMIN\0"
+  "AMDGPUISD::BUFFER_ATOMIC_INC\0"
+  "AMDGPUISD::BUFFER_ATOMIC_OR\0"
+  "AMDGPUISD::BUFFER_ATOMIC_SMAX\0"
+  "AMDGPUISD::BUFFER_ATOMIC_SMIN\0"
+  "AMDGPUISD::BUFFER_ATOMIC_SUB\0"
+  "AMDGPUISD::BUFFER_ATOMIC_SWAP\0"
+  "AMDGPUISD::BUFFER_ATOMIC_UMAX\0"
+  "AMDGPUISD::BUFFER_ATOMIC_UMIN\0"
+  "AMDGPUISD::BUFFER_ATOMIC_XOR\0"
+  "AMDGPUISD::BUFFER_LOAD\0"
+  "AMDGPUISD::BUFFER_LOAD_BYTE\0"
+  "AMDGPUISD::BUFFER_LOAD_BYTE_TFE\0"
+  "AMDGPUISD::BUFFER_LOAD_FORMAT\0"
+  "AMDGPUISD::BUFFER_LOAD_FORMAT_D16\0"
+  "AMDGPUISD::BUFFER_LOAD_FORMAT_TFE\0"
+  "AMDGPUISD::BUFFER_LOAD_SHORT\0"
+  "AMDGPUISD::BUFFER_LOAD_SHORT_TFE\0"
+  "AMDGPUISD::BUFFER_LOAD_TFE\0"
+  "AMDGPUISD::BUFFER_LOAD_UBYTE\0"
+  "AMDGPUISD::BUFFER_LOAD_UBYTE_TFE\0"
+  "AMDGPUISD::BUFFER_LOAD_USHORT\0"
+  "AMDGPUISD::BUFFER_LOAD_USHORT_TFE\0"
+  "AMDGPUISD::BUFFER_STORE\0"
+  "AMDGPUISD::BUFFER_STORE_BYTE\0"
+  "AMDGPUISD::BUFFER_STORE_FORMAT\0"
+  "AMDGPUISD::BUFFER_STORE_FORMAT_D16\0"
+  "AMDGPUISD::BUFFER_STORE_SHORT\0"
+  "AMDGPUISD::CALL\0"
+  "AMDGPUISD::CARRY\0"
+  "AMDGPUISD::CLAMP\0"
+  "AMDGPUISD::CONST_DATA_PTR\0"
+  "AMDGPUISD::COS_HW\0"
+  "AMDGPUISD::CVT_F32_UBYTE0\0"
+  "AMDGPUISD::CVT_F32_UBYTE1\0"
+  "AMDGPUISD::CVT_F32_UBYTE2\0"
+  "AMDGPUISD::CVT_F32_UBYTE3\0"
+  "AMDGPUISD::CVT_PKNORM_I16_F32\0"
+  "AMDGPUISD::CVT_PKNORM_U16_F32\0"
+  "AMDGPUISD::CVT_PKRTZ_F16_F32\0"
+  "AMDGPUISD::CVT_PK_I16_I32\0"
+  "AMDGPUISD::CVT_PK_U16_U32\0"
+  "AMDGPUISD::DENORM_MODE\0"
+  "AMDGPUISD::DIV_FIXUP\0"
+  "AMDGPUISD::DIV_FMAS\0"
+  "AMDGPUISD::DIV_SCALE\0"
+  "AMDGPUISD::DS_ORDERED_COUNT\0"
+  "AMDGPUISD::DWORDADDR\0"
+  "AMDGPUISD::ELSE\0"
+  "AMDGPUISD::ENDPGM\0"
+  "AMDGPUISD::ENDPGM_TRAP\0"
+  "AMDGPUISD::EXP\0"
+  "AMDGPUISD::FDOT2\0"
+  "AMDGPUISD::FFBH_U32\0"
+  "AMDGPUISD::FFBL_B32\0"
+  "AMDGPUISD::FLAT_LOAD_MONITOR\0"
+  "AMDGPUISD::FMAD_FTZ\0"
+  "AMDGPUISD::FMAX3\0"
+  "AMDGPUISD::FMAXIMUM3\0"
+  "AMDGPUISD::FMAX_LEGACY\0"
+  "AMDGPUISD::FMA_W_CHAIN\0"
+  "AMDGPUISD::FMED3\0"
+  "AMDGPUISD::FMIN3\0"
+  "AMDGPUISD::FMINIMUM3\0"
+  "AMDGPUISD::FMIN_LEGACY\0"
+  "AMDGPUISD::FMUL_LEGACY\0"
+  "AMDGPUISD::FMUL_W_CHAIN\0"
+  "AMDGPUISD::FP_CLASS\0"
+  "AMDGPUISD::FP_TO_FP16\0"
+  "AMDGPUISD::FRACT\0"
+  "AMDGPUISD::GLOBAL_LOAD_MONITOR\0"
+  "AMDGPUISD::IF\0"
+  "AMDGPUISD::LDS\0"
+  "AMDGPUISD::LOAD_D16_HI\0"
+  "AMDGPUISD::LOAD_D16_HI_I8\0"
+  "AMDGPUISD::LOAD_D16_HI_U8\0"
+  "AMDGPUISD::LOAD_D16_LO\0"
+  "AMDGPUISD::LOAD_D16_LO_I8\0"
+  "AMDGPUISD::LOAD_D16_LO_U8\0"
+  "AMDGPUISD::LOG\0"
+  "AMDGPUISD::LOOP\0"
+  "AMDGPUISD::MAD_I24\0"
+  "AMDGPUISD::MAD_U24\0"
+  "AMDGPUISD::MULHI_I24\0"
+  "AMDGPUISD::MULHI_U24\0"
+  "AMDGPUISD::MUL_I24\0"
+  "AMDGPUISD::MUL_U24\0"
+  "AMDGPUISD::PC_ADD_REL_OFFSET\0"
+  "AMDGPUISD::PC_ADD_REL_OFFSET64\0"
+  "AMDGPUISD::PERM\0"
+  "AMDGPUISD::RCP\0"
+  "AMDGPUISD::RCP_IFLAG\0"
+  "AMDGPUISD::RCP_LEGACY\0"
+  "AMDGPUISD::REGISTER_LOAD\0"
+  "AMDGPUISD::REGISTER_STORE\0"
+  "AMDGPUISD::RETURN_TO_EPILOG\0"
+  "AMDGPUISD::RET_GLUE\0"
+  "AMDGPUISD::RSQ\0"
+  "AMDGPUISD::RSQ_CLAMP\0"
+  "AMDGPUISD::SBUFFER_LOAD\0"
+  "AMDGPUISD::SBUFFER_LOAD_BYTE\0"
+  "AMDGPUISD::SBUFFER_LOAD_SHORT\0"
+  "AMDGPUISD::SBUFFER_LOAD_UBYTE\0"
+  "AMDGPUISD::SBUFFER_LOAD_USHORT\0"
+  "AMDGPUISD::SBUFFER_PREFETCH_DATA\0"
+  "AMDGPUISD::SETCC\0"
+  "AMDGPUISD::SIMULATED_TRAP\0"
+  "AMDGPUISD::SIN_HW\0"
+  "AMDGPUISD::SMAX3\0"
+  "AMDGPUISD::SMED3\0"
+  "AMDGPUISD::SMIN3\0"
+  "AMDGPUISD::STORE_MSKOR\0"
+  "AMDGPUISD::TBUFFER_LOAD_FORMAT\0"
+  "AMDGPUISD::TBUFFER_LOAD_FORMAT_D16\0"
+  "AMDGPUISD::TBUFFER_STORE_FORMAT\0"
+  "AMDGPUISD::TBUFFER_STORE_FORMAT_D16\0"
+  "AMDGPUISD::TC_RETURN\0"
+  "AMDGPUISD::TC_RETURN_CHAIN\0"
+  "AMDGPUISD::TC_RETURN_CHAIN_DVGPR\0"
+  "AMDGPUISD::TC_RETURN_GFX\0"
+  "AMDGPUISD::TC_RETURN_GFX_WholeWave\0"
+  "AMDGPUISD::TRAP\0"
+  "AMDGPUISD::UMAX3\0"
+  "AMDGPUISD::UMED3\0"
+  "AMDGPUISD::UMIN3\0"
+  "AMDGPUISD::URECIP\0"
+  "AMDGPUISD::WHOLE_WAVE_RETURN\0"
+  "AMDGPUISD::WHOLE_WAVE_SETUP\0"
+  ;
+#ifdef __GNUC__
+#pragma GCC diagnostic pop
+#endif
+
+static constexpr llvm::StringTable
+AMDGPUSDNodeNames = AMDGPUSDNodeNamesStorage;
+
+static const VTByHwModePair AMDGPUVTByHwModeTable[] = {
+  /* dummy */ {0, MVT::INVALID_SIMPLE_VALUE_TYPE}
+};
+
+static const SDTypeConstraint AMDGPUSDTypeConstraints[] = {
+  /* 0 */ {SDTCisVT, 0, 0, 0, MVT::Other}, 
+  /* 1 */ {SDTCisVT, 1, 0, 0, MVT::Other}, {SDTCisVT, 0, 0, 0, MVT::i1}, 
+  /* 3 */ {SDTCisVT, 2, 0, 0, MVT::Other}, {SDTCisVT, 1, 0, 0, MVT::i1}, {SDTCisVT, 0, 0, 0, MVT::i1}, 
+  /* 6 */ {SDTCisVT, 0, 0, 0, MVT::i16}, 
+  /* 7 */ {SDTCisVT, 2, 0, 0, MVT::i16}, {SDTCisVT, 1, 0, 0, MVT::i32}, {SDTCisVT, 0, 0, 0, MVT::i32}, 
+  /* 10 */ {SDTCisVT, 2, 0, 0, MVT::i32}, {SDTCisVT, 1, 0, 0, MVT::i32}, {SDTCisVT, 0, 0, 0, MVT::v4i32}, 
+  /* 13 */ {SDTCisVT, 0, 0, 0, MVT::iPTR}, {SDTCisVT, 0, 0, 0, MVT::iPTR}, 
+  /* 15 */ {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisVT, 0, 0, 0, MVT::iPTR}, 
+  /* 18 */ {SDTCisPtrTy, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 19 */ {SDTCisSameNumEltsAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 22 */ {SDTCisSameNumEltsAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 25 */ {SDTCisInt, 2, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 28 */ {SDTCisVT, 3, 0, 0, MVT::Other}, {SDTCisSameAs, 1, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 31 */ {SDTCisInt, 4, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 3, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 36 */ {SDTCisSameAs, 0, 4, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 3, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 41 */ {SDTCisSameNumEltsAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 44 */ {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 46 */ {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 48 */ {SDTCisInt, 3, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 52 */ {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 55 */ {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 3, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 1, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 59 */ {SDTCisInt, 4, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisVec, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 0, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 1, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisSameAs, 0, 3, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 64 */ {SDTCisVT, 7, 0, 0, MVT::i1}, {SDTCisVT, 6, 0, 0, MVT::i32}, {SDTCisVT, 5, 0, 0, MVT::i32}, {SDTCisVT, 4, 0, 0, MVT::i32}, {SDTCisVT, 3, 0, 0, MVT::i32}, {SDTCisVT, 2, 0, 0, MVT::i32}, {SDTCisVT, 1, 0, 0, MVT::v4i32}, 
+  /* 71 */ {SDTCisVT, 8, 0, 0, MVT::i1}, {SDTCisVT, 7, 0, 0, MVT::i32}, {SDTCisVT, 6, 0, 0, MVT::i32}, {SDTCisVT, 5, 0, 0, MVT::i32}, {SDTCisVT, 4, 0, 0, MVT::i32}, {SDTCisVT, 3, 0, 0, MVT::i32}, {SDTCisVT, 2, 0, 0, MVT::i32}, {SDTCisVT, 1, 0, 0, MVT::v4i32}, 
+  /* 79 */ {SDTCisSameAs, 0, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisPtrTy, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 81 */ {SDTCisInt, 2, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisPtrTy, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 83 */ {SDTCisVec, 2, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisPtrTy, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 85 */ {SDTCisSameAs, 1, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisInt, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 87 */ {SDTCisSameAs, 1, 2, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, {SDTCisFP, 1, 0, 0, MVT::INVALID_SIMPLE_VALUE_TYPE}, 
+  /* 89 */ {SDTCisVT, 8, 0, 0, MVT::i1}, {SDTCisVT, 7, 0, 0, MVT::i32}, {SDTCisVT, 6, 0, 0, MVT::i32}, {SDTCisVT, 5, 0, 0, MVT::i32}, {SDTCisVT, 4, 0, 0, MVT::i32}, {SDTCisVT, 3, 0, 0, MVT::i32}, {SDTCisVT, 2, 0, 0, MVT::v4i32}, 
+  /* 96 */ {SDTCisVT, 9, 0, 0, MVT::i1}, {SDTCisVT, 8, 0, 0, MVT::i32}, {SDTCisVT, 7, 0, 0, MVT::i32}, {SDTCisVT, 6, 0, 0, MVT::i32}, {SDTCisVT, 5, 0, 0, MVT::i32}, {SDTCisVT, 4, 0, 0, MVT::i32}, {SDTCisVT, 3, 0, 0, MVT::v4i32}, 
+};
+
+static const SDNodeDesc AMDGPUSDNodeDescs[] = {
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1, 83, 2}, // ATOMIC_CMP_SWAP
+    {1, 3, 0, 0, 0, 28, 48, 4}, // BFE_I32
+    {1, 3, 0, 0, 0, 47, 48, 4}, // BFE_U32
+    {1, 3, 0, 0, 0, 66, 48, 4}, // BFI
+    {1, 2, 0, 0, 0, 81, 49, 3}, // BFM
+    {1, 2, 0, 0, 0, 96, 49, 3}, // BORROW
+    {0, 2, 0|1<<SDNPHasChain, 0, 0, 114, 0, 1}, // BRANCH_COND
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 137, 89, 7}, // BUFFER_ATOMIC_ADD
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 166, 89, 7}, // BUFFER_ATOMIC_AND
+    {1, 9, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 195, 96, 7}, // BUFFER_ATOMIC_CMPSWAP
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 228, 89, 7}, // BUFFER_ATOMIC_COND_SUB_U32
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 266, 89, 7}, // BUFFER_ATOMIC_CSUB
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 296, 89, 7}, // BUFFER_ATOMIC_DEC
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 325, 89, 7}, // BUFFER_ATOMIC_FADD
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 355, 89, 7}, // BUFFER_ATOMIC_FMAX
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 385, 89, 7}, // BUFFER_ATOMIC_FMIN
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 415, 89, 7}, // BUFFER_ATOMIC_INC
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 444, 89, 7}, // BUFFER_ATOMIC_OR
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 472, 89, 7}, // BUFFER_ATOMIC_SMAX
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 502, 89, 7}, // BUFFER_ATOMIC_SMIN
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 532, 89, 7}, // BUFFER_ATOMIC_SUB
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 561, 89, 7}, // BUFFER_ATOMIC_SWAP
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 591, 89, 7}, // BUFFER_ATOMIC_UMAX
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 621, 89, 7}, // BUFFER_ATOMIC_UMIN
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 651, 89, 7}, // BUFFER_ATOMIC_XOR
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 680, 64, 7}, // BUFFER_LOAD
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 703, 64, 7}, // BUFFER_LOAD_BYTE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 731, 64, 7}, // BUFFER_LOAD_BYTE_TFE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 763, 64, 7}, // BUFFER_LOAD_FORMAT
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 793, 64, 7}, // BUFFER_LOAD_FORMAT_D16
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 827, 64, 7}, // BUFFER_LOAD_FORMAT_TFE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 861, 64, 7}, // BUFFER_LOAD_SHORT
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 890, 64, 7}, // BUFFER_LOAD_SHORT_TFE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 923, 64, 7}, // BUFFER_LOAD_TFE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 950, 64, 7}, // BUFFER_LOAD_UBYTE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 979, 64, 7}, // BUFFER_LOAD_UBYTE_TFE
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1012, 64, 7}, // BUFFER_LOAD_USHORT
+    {1, 7, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1042, 64, 7}, // BUFFER_LOAD_USHORT_TFE
+    {0, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1076, 64, 7}, // BUFFER_STORE
+    {0, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1100, 64, 7}, // BUFFER_STORE_BYTE
+    {0, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1129, 64, 7}, // BUFFER_STORE_FORMAT
+    {0, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1160, 64, 7}, // BUFFER_STORE_FORMAT_D16
+    {0, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1195, 64, 7}, // BUFFER_STORE_SHORT
+    {0, -1, 0|1<<SDNPHasChain|1<<SDNPOutGlue|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 1225, 18, 1}, // CALL
+    {1, 2, 0, 0, 0, 1241, 49, 3}, // CARRY
+    {1, 1, 0, 0, 0, 1258, 46, 2}, // CLAMP
+    {1, 1, 0, 0, 0, 1275, 13, 2}, // CONST_DATA_PTR
+    {1, 1, 0, 0, 0, 1301, 46, 2}, // COS_HW
+    {1, 1, 0, 0, 0, 1319, 41, 3}, // CVT_F32_UBYTE0
+    {1, 1, 0, 0, 0, 1345, 41, 3}, // CVT_F32_UBYTE1
+    {1, 1, 0, 0, 0, 1371, 41, 3}, // CVT_F32_UBYTE2
+    {1, 1, 0, 0, 0, 1397, 41, 3}, // CVT_F32_UBYTE3
+    {1, 2, 0, 0, 0, 1423, 87, 2}, // CVT_PKNORM_I16_F32
+    {1, 2, 0, 0, 0, 1453, 87, 2}, // CVT_PKNORM_U16_F32
+    {1, 2, 0, 0, 0, 1483, 87, 2}, // CVT_PKRTZ_F16_F32
+    {1, 2, 0, 0, 0, 1512, 85, 2}, // CVT_PK_I16_I32
+    {1, 2, 0, 0, 0, 1538, 85, 2}, // CVT_PK_U16_U32
+    {0, 1, 0|1<<SDNPHasChain|1<<SDNPOutGlue|1<<SDNPOptInGlue, 0, 0, 1564, 21, 1}, // DENORM_MODE
+    {1, 3, 0, 0, 0, 1587, 55, 4}, // DIV_FIXUP
+    {1, 4, 0|1<<SDNPOptInGlue, 0, 0, 1608, 31, 5}, // DIV_FMAS
+    {2, 3, 0, 0, 0, 1628, 36, 5}, // DIV_SCALE
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPInGlue|1<<SDNPMemOperand, 0, 0, 1649, 7, 3}, // DS_ORDERED_COUNT
+    {1, 1, 0, 0, 0, 1677, 44, 2}, // DWORDADDR
+    {1, 2, 0|1<<SDNPHasChain, 0, 0, 1698, 3, 3}, // ELSE
+    {0, 0, 0|1<<SDNPHasChain|1<<SDNPOptInGlue, 0, 0, 1714, 0, 0}, // ENDPGM
+    {0, 0, 0|1<<SDNPHasChain, 0, 0, 1732, 0, 0}, // ENDPGM_TRAP
+    {1, 1, 0, 0, 0, 1755, 46, 2}, // EXP
+    {1, 4, 0, 0, 0, 1770, 59, 5}, // FDOT2
+    {1, 1, 0, 0, 0, 1787, 19, 3}, // FFBH_U32
+    {1, 1, 0, 0, 0, 1807, 19, 3}, // FFBL_B32
+    {1, 1, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 1827, 80, 1}, // FLAT_LOAD_MONITOR
+    {1, 3, 0, 0, 0, 1856, 55, 4}, // FMAD_FTZ
+    {1, 3, 0, 0, 0, 1876, 55, 4}, // FMAX3
+    {1, 3, 0, 0, 0, 1893, 55, 4}, // FMAXIMUM3
+    {1, 2, 0, 0, 0, 1914, 52, 3}, // FMAX_LEGACY
+    {1, 3, 0|1<<SDNPHasChain|1<<SDNPOutGlue|1<<SDNPOptInGlue, 0, 0, 1937, 55, 4}, // FMA_W_CHAIN
+    {1, 3, 0, 0, 0, 1960, 55, 4}, // FMED3
+    {1, 3, 0, 0, 0, 1977, 55, 4}, // FMIN3
+    {1, 3, 0, 0, 0, 1994, 55, 4}, // FMINIMUM3
+    {1, 2, 0, 0, 0, 2015, 52, 3}, // FMIN_LEGACY
+    {1, 2, 0, 0, 0, 2038, 52, 3}, // FMUL_LEGACY
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPOutGlue|1<<SDNPOptInGlue, 0, 0, 2061, 52, 3}, // FMUL_W_CHAIN
+    {1, 2, 0, 0, 0, 2085, 25, 3}, // FP_CLASS
+    {1, 1, 0, 0, 0, 2105, 22, 3}, // FP_TO_FP16
+    {1, 1, 0, 0, 0, 2127, 46, 2}, // FRACT
+    {1, 1, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2144, 80, 1}, // GLOBAL_LOAD_MONITOR
+    {1, 2, 0|1<<SDNPHasChain, 0, 0, 2175, 3, 3}, // IF
+    {1, 1, 0, 0, 0, 2189, 16, 2}, // LDS
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2204, 79, 2}, // LOAD_D16_HI
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2227, 79, 2}, // LOAD_D16_HI_I8
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2253, 79, 2}, // LOAD_D16_HI_U8
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2279, 79, 2}, // LOAD_D16_LO
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2302, 79, 2}, // LOAD_D16_LO_I8
+    {1, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2328, 79, 2}, // LOAD_D16_LO_U8
+    {1, 1, 0, 0, 0, 2354, 46, 2}, // LOG
+    {0, 2, 0|1<<SDNPHasChain, 0, 0, 2369, 1, 2}, // LOOP
+    {1, 3, 0, 0, 0, 2385, 48, 4}, // MAD_I24
+    {1, 3, 0, 0, 0, 2404, 48, 4}, // MAD_U24
+    {1, 2, 0, 0, 0, 2423, 49, 3}, // MULHI_I24
+    {1, 2, 0, 0, 0, 2444, 49, 3}, // MULHI_U24
+    {1, 2, 0, 0, 0, 2465, 0, 0}, // MUL_I24
+    {1, 2, 0, 0, 0, 2484, 0, 0}, // MUL_U24
+    {1, 2, 0, 0, 0, 2503, 15, 3}, // PC_ADD_REL_OFFSET
+    {1, 1, 0, 0, 0, 2532, 16, 2}, // PC_ADD_REL_OFFSET64
+    {1, 3, 0, 0, 0, 2563, 48, 4}, // PERM
+    {1, 1, 0, 0, 0, 2579, 46, 2}, // RCP
+    {1, 1, 0, 0, 0, 2594, 46, 2}, // RCP_IFLAG
+    {1, 1, 0, 0, 0, 2615, 46, 2}, // RCP_LEGACY
+    {1, 2, 0|1<<SDNPHasChain, 0, 0, 2637, 81, 2}, // REGISTER_LOAD
+    {0, 3, 0|1<<SDNPHasChain, 0, 0, 2662, 81, 2}, // REGISTER_STORE
+    {0, 0, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 2688, 0, 0}, // RETURN_TO_EPILOG
+    {0, 0, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 2716, 0, 0}, // RET_GLUE
+    {1, 1, 0, 0, 0, 2736, 46, 2}, // RSQ
+    {1, 1, 0, 0, 0, 2751, 46, 2}, // RSQ_CLAMP
+    {1, 3, 0|1<<SDNPMemOperand, 0, 0, 2772, 68, 3}, // SBUFFER_LOAD
+    {1, 3, 0|1<<SDNPMemOperand, 0, 0, 2796, 68, 3}, // SBUFFER_LOAD_BYTE
+    {1, 3, 0|1<<SDNPMemOperand, 0, 0, 2825, 68, 3}, // SBUFFER_LOAD_SHORT
+    {1, 3, 0|1<<SDNPMemOperand, 0, 0, 2855, 68, 3}, // SBUFFER_LOAD_UBYTE
+    {1, 3, 0|1<<SDNPMemOperand, 0, 0, 2885, 68, 3}, // SBUFFER_LOAD_USHORT
+    {0, 3, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 2916, 10, 3}, // SBUFFER_PREFETCH_DATA
+    {1, 3, 0, 0, 0, 2949, 28, 3}, // SETCC
+    {0, 0, 0|1<<SDNPHasChain, 0, 0, 2966, 0, 0}, // SIMULATED_TRAP
+    {1, 1, 0, 0, 0, 2992, 46, 2}, // SIN_HW
+    {1, 3, 0, 0, 0, 3010, 48, 4}, // SMAX3
+    {1, 3, 0, 0, 0, 3027, 48, 4}, // SMED3
+    {1, 3, 0, 0, 0, 3044, 48, 4}, // SMIN3
+    {0, 2, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 3061, 0, 0}, // STORE_MSKOR
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 3084, 71, 8}, // TBUFFER_LOAD_FORMAT
+    {1, 8, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 3115, 71, 8}, // TBUFFER_LOAD_FORMAT_D16
+    {0, 9, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 3150, 71, 8}, // TBUFFER_STORE_FORMAT
+    {0, 9, 0|1<<SDNPHasChain|1<<SDNPMemOperand, 0, 0, 3182, 71, 8}, // TBUFFER_STORE_FORMAT_D16
+    {0, 3, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3218, 18, 1}, // TC_RETURN
+    {0, -1, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3239, 18, 1}, // TC_RETURN_CHAIN
+    {0, -1, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3266, 18, 1}, // TC_RETURN_CHAIN_DVGPR
+    {0, 3, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3299, 18, 1}, // TC_RETURN_GFX
+    {0, 3, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3324, 18, 1}, // TC_RETURN_GFX_WholeWave
+    {0, 1, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3359, 6, 1}, // TRAP
+    {1, 3, 0, 0, 0, 3375, 48, 4}, // UMAX3
+    {1, 3, 0, 0, 0, 3392, 48, 4}, // UMED3
+    {1, 3, 0, 0, 0, 3409, 48, 4}, // UMIN3
+    {1, 1, 0, 0, 0, 3426, 44, 2}, // URECIP
+    {0, 0, 0|1<<SDNPHasChain|1<<SDNPOptInGlue|1<<SDNPVariadic, 0, 0, 3444, 0, 0}, // WHOLE_WAVE_RETURN
+    {1, 0, 0|1<<SDNPHasChain, 0, 0, 3473, 21, 1}, // WHOLE_WAVE_SETUP
+};
+
+static const SDNodeInfo AMDGPUGenSDNodeInfo(
+    /*NumOpcodes=*/143, AMDGPUSDNodeDescs, AMDGPUSDNodeNames,
+    AMDGPUVTByHwModeTable, AMDGPUSDTypeConstraints);
+
+} // namespace llvm
+
+#endif // GET_SDNODE_DESC
+

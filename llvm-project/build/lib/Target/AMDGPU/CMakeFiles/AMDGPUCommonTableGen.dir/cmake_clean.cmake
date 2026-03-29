@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "AMDGPUGenAsmMatcher.inc"
+  "AMDGPUGenAsmWriter.inc"
+  "AMDGPUGenCallingConv.inc"
+  "AMDGPUGenDAGISel.inc"
+  "AMDGPUGenDisassemblerTables.inc"
+  "AMDGPUGenGlobalISel.inc"
+  "AMDGPUGenInstrInfo.inc"
+  "AMDGPUGenMCCodeEmitter.inc"
+  "AMDGPUGenMCPseudoLowering.inc"
+  "AMDGPUGenPostLegalizeGICombiner.inc"
+  "AMDGPUGenPreLegalizeGICombiner.inc"
+  "AMDGPUGenRegBankGICombiner.inc"
+  "AMDGPUGenRegisterBank.inc"
+  "AMDGPUGenRegisterInfo.inc"
+  "AMDGPUGenRegisterInfoEnums.inc"
+  "AMDGPUGenRegisterInfoHeader.inc"
+  "AMDGPUGenRegisterInfoMCDesc.inc"
+  "AMDGPUGenRegisterInfoTargetDesc.inc"
+  "AMDGPUGenSDNodeInfo.inc"
+  "AMDGPUGenSearchableTables.inc"
+  "AMDGPUGenSubtargetInfo.inc"
+  "CMakeFiles/AMDGPUCommonTableGen"
+  "R600GenAsmWriter.inc"
+  "R600GenCallingConv.inc"
+  "R600GenDAGISel.inc"
+  "R600GenDFAPacketizer.inc"
+  "R600GenInstrInfo.inc"
+  "R600GenMCCodeEmitter.inc"
+  "R600GenRegisterInfo.inc"
+  "R600GenRegisterInfoEnums.inc"
+  "R600GenRegisterInfoHeader.inc"
+  "R600GenRegisterInfoMCDesc.inc"
+  "R600GenRegisterInfoTargetDesc.inc"
+  "R600GenSubtargetInfo.inc"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/AMDGPUCommonTableGen.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
